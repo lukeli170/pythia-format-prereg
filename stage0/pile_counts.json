@@ -1,0 +1,135 @@
+{
+ "source": "stage0/pile/shard00_first400MB.jsonl.zst",
+ "script_sha256": "67fad62724f344629ea81bfc1f3287e68d616030537eb69e41f44b4e51962383",
+ "documents": 224486,
+ "json_bytes": 1294335730,
+ "lines": 14222283,
+ "seconds": 9,
+ "counts": {
+  ":": {
+   "space": 33488,
+   "nospace": 88765,
+   "excluded": 10967
+  },
+  "=": {
+   "space": 130,
+   "nospace": 3570,
+   "excluded": 1133
+  },
+  " =": {
+   "space": 5372,
+   "nospace": 57,
+   "excluded": 16380
+  },
+  " -": {
+   "space": 6170,
+   "nospace": 14885,
+   "excluded": 3880
+  },
+  " –": {
+   "space": 3251,
+   "nospace": 25,
+   "excluded": 575
+  },
+  " —": {
+   "space": 249,
+   "nospace": 0,
+   "excluded": 31
+  },
+  " |": {
+   "space": 515,
+   "nospace": 52,
+   "excluded": 153
+  },
+  "|": {
+   "space": 23,
+   "nospace": 62,
+   "excluded": 47
+  },
+  ",": {
+   "space": 65156,
+   "nospace": 656,
+   "excluded": 8310
+  },
+  ";": {
+   "space": 1228,
+   "nospace": 85,
+   "excluded": 355
+  },
+  "\t": {
+   "space": 1,
+   "nospace": 1835,
+   "excluded": 207
+  },
+  " ->": {
+   "space": 109,
+   "nospace": 1,
+   "excluded": 43
+  },
+  " =>": {
+   "space": 32,
+   "nospace": 0,
+   "excluded": 29
+  },
+  " :": {
+   "space": 1204,
+   "nospace": 230,
+   "excluded": 1020
+  },
+  "~": {
+   "space": 2,
+   "nospace": 110,
+   "excluded": 42
+  },
+  "^": {
+   "space": 3,
+   "nospace": 57,
+   "excluded": 381
+  },
+  "@": {
+   "space": 13,
+   "nospace": 822,
+   "excluded": 93
+  },
+  "#": {
+   "space": 149,
+   "nospace": 171,
+   "excluded": 159
+  },
+  "%": {
+   "space": 2,
+   "nospace": 9,
+   "excluded": 229
+  },
+  "&": {
+   "space": 14,
+   "nospace": 349,
+   "excluded": 191
+  },
+  "*": {
+   "space": 55,
+   "nospace": 58,
+   "excluded": 348
+  },
+  "+": {
+   "space": 47,
+   "nospace": 3891,
+   "excluded": 181
+  },
+  "/": {
+   "space": 131,
+   "nospace": 5588,
+   "excluded": 882
+  },
+  "§": {
+   "space": 1,
+   "nospace": 0,
+   "excluded": 1
+  },
+  "¦": {
+   "space": 0,
+   "nospace": 0,
+   "excluded": 0
+  }
+ }
+}

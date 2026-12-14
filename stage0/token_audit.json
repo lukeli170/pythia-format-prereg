@@ -1,0 +1,1371 @@
+{
+ "fs|:": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   27
+  ],
+  "one_token_delim": true
+ },
+ "zs|:": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   27
+  ],
+  "one_token_delim": true
+ },
+ "fs|=": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   30
+  ],
+  "one_token_delim": true
+ },
+ "zs|=": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   30
+  ],
+  "one_token_delim": true
+ },
+ "fs| =": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   426
+  ],
+  "one_token_delim": true
+ },
+ "zs| =": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   426
+  ],
+  "one_token_delim": true
+ },
+ "fs| -": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   428
+  ],
+  "one_token_delim": true
+ },
+ "zs| -": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   428
+  ],
+  "one_token_delim": true
+ },
+ "fs| –": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   1108
+  ],
+  "one_token_delim": true
+ },
+ "zs| –": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   1108
+  ],
+  "one_token_delim": true
+ },
+ "fs| —": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   1905
+  ],
+  "one_token_delim": true
+ },
+ "zs| —": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   1905
+  ],
+  "one_token_delim": true
+ },
+ "fs| |": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   1040
+  ],
+  "one_token_delim": true
+ },
+ "zs| |": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   1040
+  ],
+  "one_token_delim": true
+ },
+ "fs||": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   93
+  ],
+  "one_token_delim": true
+ },
+ "zs||": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   93
+  ],
+  "one_token_delim": true
+ },
+ "fs|,": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   13
+  ],
+  "one_token_delim": true
+ },
+ "zs|,": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   13
+  ],
+  "one_token_delim": true
+ },
+ "fs|;": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   28
+  ],
+  "one_token_delim": true
+ },
+ "zs|;": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   28
+  ],
+  "one_token_delim": true
+ },
+ "fs|\t": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   186
+  ],
+  "one_token_delim": true
+ },
+ "zs|\t": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   186
+  ],
+  "one_token_delim": true
+ },
+ "fs| ->": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   5204
+  ],
+  "one_token_delim": true
+ },
+ "zs| ->": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   5204
+  ],
+  "one_token_delim": true
+ },
+ "fs| =>": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   3001
+  ],
+  "one_token_delim": true
+ },
+ "zs| =>": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   3001
+  ],
+  "one_token_delim": true
+ },
+ "fs| :": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   1163
+  ],
+  "one_token_delim": true
+ },
+ "zs| :": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   1163
+  ],
+  "one_token_delim": true
+ },
+ "fs|~": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   95
+  ],
+  "one_token_delim": true
+ },
+ "zs|~": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   95
+  ],
+  "one_token_delim": true
+ },
+ "fs|^": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   63
+  ],
+  "one_token_delim": true
+ },
+ "zs|^": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   63
+  ],
+  "one_token_delim": true
+ },
+ "fs|@": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   33
+  ],
+  "one_token_delim": true
+ },
+ "zs|@": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   33
+  ],
+  "one_token_delim": true
+ },
+ "fs|#": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   4
+  ],
+  "one_token_delim": true
+ },
+ "zs|#": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   4
+  ],
+  "one_token_delim": true
+ },
+ "fs|%": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   6
+  ],
+  "one_token_delim": true
+ },
+ "zs|%": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   6
+  ],
+  "one_token_delim": true
+ },
+ "fs|&": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   7
+  ],
+  "one_token_delim": true
+ },
+ "zs|&": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   7
+  ],
+  "one_token_delim": true
+ },
+ "fs|*": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   11
+  ],
+  "one_token_delim": true
+ },
+ "zs|*": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   11
+  ],
+  "one_token_delim": true
+ },
+ "fs|+": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   12
+  ],
+  "one_token_delim": true
+ },
+ "zs|+": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   12
+  ],
+  "one_token_delim": true
+ },
+ "fs|/": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   16
+  ],
+  "one_token_delim": true
+ },
+ "zs|/": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   16
+  ],
+  "one_token_delim": true
+ },
+ "fs|§": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   7803
+  ],
+  "one_token_delim": true
+ },
+ "zs|§": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   7803
+  ],
+  "one_token_delim": true
+ },
+ "fs|¦": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   26218
+  ],
+  "one_token_delim": true
+ },
+ "zs|¦": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": [
+   26218
+  ],
+  "one_token_delim": true
+ },
+ "qa|": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": []
+ },
+ "fs|": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": []
+ },
+ "zs|": {
+  "fails": {
+   "capital": 0,
+   "antonym": 0,
+   "plural": 0,
+   "successor": 0,
+   "lookup": 0,
+   "past_tense": 0,
+   "singular": 0,
+   "num_successor": 0,
+   "lookup8": 0,
+   "lookup_conj": 0,
+   "lookup_case": 0,
+   "liu:first_letter": 0,
+   "liu:uppercase": 0,
+   "liu:translate_sp_eng": 0,
+   "liu:translate_fr_eng": 0,
+   "liu:translate_sp_eng_first": 0,
+   "liu:translate_fr_eng_first": 0,
+   "liu:upper_first": 0
+  },
+  "delim_ids": []
+ }
+}

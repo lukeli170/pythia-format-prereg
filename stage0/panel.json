@@ -1,0 +1,54 @@
+{
+ "realistic": [
+  ":",
+  " -",
+  " ="
+ ],
+ "ranked_candidates": [
+  [
+   ":",
+   33488
+  ],
+  [
+   " -",
+   6170
+  ],
+  [
+   " =",
+   5372
+  ],
+  [
+   " –",
+   3251
+  ],
+  [
+   " |",
+   515
+  ],
+  [
+   " —",
+   249
+  ],
+  [
+   "=",
+   130
+  ],
+  [
+   "|",
+   23
+  ]
+ ],
+ "no_delimiter": "",
+ "rare": "¦",
+ "qa": "qa|",
+ "arrow": " ->",
+ "position_shift_kept": false,
+ "tab_natural": false,
+ "tab_counts": {
+  "space": 1,
+  "nospace": 1835,
+  "excluded": 207
+ },
+ "items_sha256": "3224d709ee7335cea1ccaec7f9a5758b5637648bd689693a8114904d3ecc76af",
+ "audit_sha256": "aff44a661e2b76870ac8a85eefe2a1711f07f2c7c077190a7f8cfd63a40b8048"
+}
