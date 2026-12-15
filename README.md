@@ -18,3 +18,9 @@ Author: Luke Li. Analysis assistance by AI agents (Claude), as disclosed in the 
   - Disclosure: the plan was formed from dev runs only (160M seeds 0–1, 410M seed 0). Those dev results and the Stage 0 audits (Pile-shard separator counts, tokenizer audit, pilots) are in `stage0/` and `stage1/dev/`.
   - `stage0/items.json` includes rows (tasks `liu:*`) taken from Liu et al. (2026), github.com/KaiserWhoLearns/ElementalTask (commit 82a0d57), MIT License, Copyright (c) 2026 Kaiser Sun; see `stage0/THIRD_PARTY_ElementalTask_LICENSE`. Those pilot tasks are not scored in Stage 1.
   - Committed before any held-out run is scored on these items.
+- `maintrack/phase1/PHASE1_PLAN.md` (Phase 1 of the main-track plan): does the repeated key–value colon also steer task identification on a second same-candidate family? City → country / language / continent / capital (Lyon → France / French / Europe / Paris); only the demonstrations say which answer type is wanted, so a model that ignores them scores ≤ 1/4.
+  - Runs: Pythia-160M seeds 2–9 and 410M seeds 1–9. They were already used in Studies 4–6 but have never been scored on these items.
+  - Statistic: G = colon minus no separator, family-mean accuracy averaged over steps 1k–64k. Stage 1's sign-test rule with TAU = .05.
+  - Hashes: `maintrack/phase1/PHASE1.sha256` pins the plan, the scorer and tests (`maintrack/phase1/score.py`, `tests.py`), the independent verifier (`verify_claude2.py`, written from the plan text alone), the blind forecasts, the frozen items (`items_familyB.json`, built by `make_familyB.py` from `familyB/candidates.json`), and the dev-pilot results that set TAU.
+  - Disclosure: TAU, keeping all four tasks and the choice of this family were made after the dev pilot (160M seeds 0–1, 410M seed 0); see §6 of the plan.
+  - Committed before any held-out run is scored on these items.

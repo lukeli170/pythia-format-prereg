@@ -1,0 +1,735 @@
+{
+ "tokenizers": {
+  "pythia": "EleutherAI/pythia-160m",
+  "olmo2": "allenai/OLMo-2-1124-7B"
+ },
+ "formats": [
+  "fs|",
+  "fs|:",
+  "fs|=",
+  "fs| =",
+  "fs| -",
+  "fs| –",
+  "fs| —",
+  "fs| |",
+  "fs||",
+  "fs|,",
+  "fs|;",
+  "fs|\t",
+  "fs| ->",
+  "fs| =>",
+  "fs| :",
+  "fs|~",
+  "fs|^",
+  "fs|@",
+  "fs|#",
+  "fs|%",
+  "fs|&",
+  "fs|*",
+  "fs|+",
+  "fs|/",
+  "fs|§",
+  "fs|¦",
+  "zs|",
+  "zs|:",
+  "zs|=",
+  "zs| =",
+  "zs| -",
+  "zs| –",
+  "zs| —",
+  "zs| |",
+  "zs||",
+  "zs|,",
+  "zs|;",
+  "zs|\t",
+  "zs| ->",
+  "zs| =>",
+  "zs| :",
+  "zs|~",
+  "zs|^",
+  "zs|@",
+  "zs|#",
+  "zs|%",
+  "zs|&",
+  "zs|*",
+  "zs|+",
+  "zs|/",
+  "zs|§",
+  "zs|¦",
+  "qa|",
+  "mm|:| -",
+  "mm| -|:"
+ ],
+ "n_items": {
+  "b_country": 210,
+  "b_language": 210,
+  "b_continent": 210,
+  "b_capital": 210
+ },
+ "fails": {
+  "pythia": {
+   "fs|": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|:": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|=": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| =": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| -": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| –": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| —": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| |": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs||": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|,": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|;": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|\t": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| ->": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| =>": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| :": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|~": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|^": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|@": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|#": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|%": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|&": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|*": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|+": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|/": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|§": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|¦": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|:": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|=": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| =": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| -": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| –": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| —": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| |": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs||": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|,": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|;": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|\t": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| ->": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| =>": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| :": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|~": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|^": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|@": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|#": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|%": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|&": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|*": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|+": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|/": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|§": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|¦": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "qa|": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "mm|:| -": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "mm| -|:": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   }
+  },
+  "olmo2": {
+   "fs|": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|:": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|=": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| =": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| -": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| –": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| —": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| |": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs||": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|,": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|;": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|\t": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| ->": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| =>": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs| :": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|~": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|^": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|@": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|#": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|%": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|&": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|*": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|+": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|/": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|§": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "fs|¦": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|:": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|=": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| =": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| -": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| –": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| —": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| |": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs||": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|,": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|;": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|\t": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| ->": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| =>": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs| :": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|~": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|^": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|@": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|#": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|%": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|&": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|*": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|+": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|/": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|§": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "zs|¦": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "qa|": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "mm|:| -": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   },
+   "mm| -|:": {
+    "b_country": 0,
+    "b_language": 0,
+    "b_continent": 0,
+    "b_capital": 0
+   }
+  }
+ }
+}

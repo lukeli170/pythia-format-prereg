@@ -1,0 +1,1781 @@
+{
+ "B1_country_currency": {
+  "kept": [
+   [
+    "France",
+    "Paris",
+    "French",
+    "euro",
+    "Europe"
+   ],
+   [
+    "Germany",
+    "Berlin",
+    "German",
+    "euro",
+    "Europe"
+   ],
+   [
+    "Italy",
+    "Rome",
+    "Italian",
+    "euro",
+    "Europe"
+   ],
+   [
+    "Spain",
+    "Madrid",
+    "Spanish",
+    "euro",
+    "Europe"
+   ],
+   [
+    "Portugal",
+    "Lisbon",
+    "Portuguese",
+    "euro",
+    "Europe"
+   ],
+   [
+    "Greece",
+    "Athens",
+    "Greek",
+    "euro",
+    "Europe"
+   ],
+   [
+    "Netherlands",
+    "Amsterdam",
+    "Dutch",
+    "euro",
+    "Europe"
+   ],
+   [
+    "Finland",
+    "Helsinki",
+    "Finnish",
+    "euro",
+    "Europe"
+   ],
+   [
+    "Britain",
+    "London",
+    "English",
+    "pound",
+    "Europe"
+   ],
+   [
+    "Korea",
+    "Seoul",
+    "Korean",
+    "won",
+    "Asia"
+   ],
+   [
+    "Syria",
+    "Damascus",
+    "Arabic",
+    "pound",
+    "Asia"
+   ],
+   [
+    "Egypt",
+    "Cairo",
+    "Arabic",
+    "pound",
+    "Africa"
+   ],
+   [
+    "Canada",
+    "Ottawa",
+    "English",
+    "dollar",
+    "America"
+   ],
+   [
+    "Jamaica",
+    "Kingston",
+    "English",
+    "dollar",
+    "America"
+   ]
+  ],
+  "dropped": {
+   "Sweden": [
+    "pythia:krona",
+    "olmo2:krona"
+   ],
+   "Norway": [
+    "pythia:krone",
+    "olmo2:krone"
+   ],
+   "Denmark": [
+    "pythia:krone",
+    "olmo2:krone"
+   ],
+   "Poland": [
+    "pythia:zloty",
+    "olmo2:zloty"
+   ],
+   "Russia": [
+    "pythia:ruble",
+    "olmo2:ruble"
+   ],
+   "Ukraine": [
+    "pythia:Kyiv",
+    "pythia:hryvnia",
+    "olmo2:Kyiv",
+    "olmo2:hryvnia"
+   ],
+   "Hungary": [
+    "pythia:forint",
+    "olmo2:forint"
+   ],
+   "Czechia": [
+    "pythia:koruna",
+    "olmo2:koruna"
+   ],
+   "Romania": [
+    "pythia:Bucharest",
+    "pythia:leu",
+    "olmo2:Bucharest",
+    "olmo2:leu"
+   ],
+   "Serbia": [
+    "pythia:Belgrade",
+    "pythia:dinar",
+    "olmo2:Belgrade",
+    "olmo2:dinar"
+   ],
+   "Iceland": [
+    "pythia:Reykjavik",
+    "pythia:Icelandic",
+    "pythia:krona",
+    "olmo2:Reykjavik",
+    "olmo2:krona"
+   ],
+   "Japan": [
+    "pythia:yen"
+   ],
+   "China": [
+    "pythia:yuan"
+   ],
+   "Vietnam": [
+    "pythia:Hanoi",
+    "pythia:dong",
+    "olmo2:Hanoi"
+   ],
+   "Thailand": [
+    "pythia:baht",
+    "olmo2:baht"
+   ],
+   "Indonesia": [
+    "pythia:Jakarta",
+    "pythia:rupiah",
+    "olmo2:rupiah"
+   ],
+   "Pakistan": [
+    "pythia:Islamabad",
+    "pythia:Urdu",
+    "pythia:rupee",
+    "olmo2:rupee"
+   ],
+   "Iran": [
+    "pythia:rial",
+    "olmo2:rial"
+   ],
+   "Israel": [
+    "pythia:shekel",
+    "olmo2:shekel"
+   ],
+   "Mongolia": [
+    "pythia:Ulaanbaatar",
+    "pythia:Mongolian",
+    "pythia:tugrik",
+    "olmo2:Ulaanbaatar",
+    "olmo2:Mongolian",
+    "olmo2:tugrik"
+   ],
+   "Bangladesh": [
+    "pythia:Dhaka",
+    "pythia:Bengali",
+    "pythia:taka",
+    "olmo2:Dhaka",
+    "olmo2:Bengali",
+    "olmo2:taka"
+   ],
+   "Nepal": [
+    "pythia:Kathmandu",
+    "pythia:Nepali",
+    "pythia:rupee",
+    "olmo2:Kathmandu",
+    "olmo2:Nepali",
+    "olmo2:rupee"
+   ],
+   "Malaysia": [
+    "pythia:Kuala",
+    "pythia:ringgit",
+    "olmo2:ringgit"
+   ],
+   "Philippines": [
+    "pythia:Filipino",
+    "pythia:peso"
+   ],
+   "Iraq": [
+    "pythia:dinar",
+    "olmo2:dinar"
+   ],
+   "Kenya": [
+    "pythia:Nairobi",
+    "pythia:Swahili",
+    "pythia:shilling",
+    "olmo2:Swahili",
+    "olmo2:shilling"
+   ],
+   "Nigeria": [
+    "pythia:Abuja",
+    "pythia:naira",
+    "olmo2:Abuja",
+    "olmo2:naira"
+   ],
+   "Morocco": [
+    "pythia:Rabat",
+    "pythia:dirham",
+    "olmo2:Rabat",
+    "olmo2:dirham"
+   ],
+   "Ghana": [
+    "pythia:Accra",
+    "pythia:cedi",
+    "olmo2:Accra",
+    "olmo2:cedi"
+   ],
+   "Tanzania": [
+    "pythia:Dodoma",
+    "pythia:Swahili",
+    "pythia:shilling",
+    "olmo2:Dodoma",
+    "olmo2:Swahili",
+    "olmo2:shilling"
+   ],
+   "Ethiopia": [
+    "pythia:Addis",
+    "pythia:Amharic",
+    "pythia:birr",
+    "olmo2:Addis",
+    "olmo2:Amharic",
+    "olmo2:birr"
+   ],
+   "Algeria": [
+    "pythia:Algiers",
+    "pythia:dinar",
+    "olmo2:Algiers",
+    "olmo2:dinar"
+   ],
+   "Senegal": [
+    "pythia:Dakar",
+    "olmo2:Dakar"
+   ],
+   "Somalia": [
+    "pythia:Mogadishu",
+    "pythia:Somali",
+    "pythia:shilling",
+    "olmo2:Mogadishu",
+    "olmo2:shilling"
+   ],
+   "Angola": [
+    "pythia:Luanda",
+    "pythia:kwanza",
+    "olmo2:Luanda",
+    "olmo2:kwanza"
+   ],
+   "Zambia": [
+    "pythia:Lusaka",
+    "pythia:kwacha",
+    "olmo2:Lusaka",
+    "olmo2:kwacha"
+   ],
+   "Mexico": [
+    "pythia:peso",
+    "answer=query"
+   ],
+   "Brazil": [
+    "pythia:Brasilia",
+    "olmo2:Brasilia"
+   ],
+   "Peru": [
+    "pythia:Lima"
+   ],
+   "Cuba": [
+    "pythia:Havana",
+    "pythia:peso"
+   ],
+   "Chile": [
+    "pythia:peso"
+   ],
+   "Argentina": [
+    "pythia:peso"
+   ]
+  }
+ },
+ "B1D_country_demonym": {
+  "kept": [
+   [
+    "Austria",
+    "Vienna",
+    "German",
+    "Europe",
+    "Austrian"
+   ],
+   [
+    "Switzerland",
+    "Bern",
+    "German",
+    "Europe",
+    "Swiss"
+   ],
+   [
+    "Ireland",
+    "Dublin",
+    "English",
+    "Europe",
+    "Irish"
+   ],
+   [
+    "Scotland",
+    "Edinburgh",
+    "English",
+    "Europe",
+    "Scottish"
+   ],
+   [
+    "Britain",
+    "London",
+    "English",
+    "Europe",
+    "British"
+   ],
+   [
+    "Canada",
+    "Ottawa",
+    "English",
+    "America",
+    "Canadian"
+   ],
+   [
+    "Egypt",
+    "Cairo",
+    "Arabic",
+    "Africa",
+    "Egyptian"
+   ],
+   [
+    "Iraq",
+    "Baghdad",
+    "Arabic",
+    "Asia",
+    "Iraqi"
+   ],
+   [
+    "Syria",
+    "Damascus",
+    "Arabic",
+    "Asia",
+    "Syrian"
+   ],
+   [
+    "Iran",
+    "Tehran",
+    "Persian",
+    "Asia",
+    "Iranian"
+   ],
+   [
+    "Israel",
+    "Jerusalem",
+    "Hebrew",
+    "Asia",
+    "Israeli"
+   ],
+   [
+    "Belgium",
+    "Brussels",
+    "French",
+    "Europe",
+    "Belgian"
+   ]
+  ],
+  "dropped": {
+   "Chile": [
+    "pythia:Chilean",
+    "olmo2:Chilean"
+   ],
+   "Peru": [
+    "pythia:Lima",
+    "pythia:Peruvian",
+    "olmo2:Peruvian"
+   ],
+   "Cuba": [
+    "pythia:Havana"
+   ],
+   "Colombia": [
+    "pythia:Bogota",
+    "pythia:Colombian",
+    "olmo2:Bogota"
+   ],
+   "Venezuela": [
+    "pythia:Caracas",
+    "pythia:Venezuelan",
+    "olmo2:Caracas"
+   ],
+   "Jamaica": [
+    "pythia:Jamaican",
+    "olmo2:Jamaican"
+   ],
+   "Brazil": [
+    "pythia:Brasilia",
+    "olmo2:Brasilia"
+   ],
+   "Morocco": [
+    "pythia:Rabat",
+    "pythia:Moroccan",
+    "olmo2:Rabat"
+   ],
+   "Nigeria": [
+    "pythia:Abuja",
+    "olmo2:Abuja"
+   ],
+   "Kenya": [
+    "pythia:Nairobi",
+    "pythia:Swahili",
+    "pythia:Kenyan",
+    "olmo2:Swahili",
+    "olmo2:Kenyan"
+   ],
+   "Ghana": [
+    "pythia:Accra",
+    "pythia:Ghanaian",
+    "olmo2:Accra",
+    "olmo2:Ghanaian"
+   ],
+   "Algeria": [
+    "pythia:Algiers",
+    "pythia:Algerian",
+    "olmo2:Algiers",
+    "olmo2:Algerian"
+   ],
+   "Lebanon": [
+    "pythia:Beirut"
+   ],
+   "Jordan": [
+    "pythia:Amman",
+    "pythia:Jordanian",
+    "olmo2:Amman",
+    "olmo2:Jordanian"
+   ],
+   "India": [
+    "pythia:Hindi"
+   ],
+   "Pakistan": [
+    "pythia:Islamabad",
+    "pythia:Urdu"
+   ],
+   "Afghanistan": [
+    "pythia:Kabul",
+    "pythia:Pashto",
+    "olmo2:Pashto"
+   ],
+   "Taiwan": [
+    "pythia:Taipei",
+    "pythia:Taiwanese"
+   ],
+   "Australia": [
+    "pythia:Canberra",
+    "pythia:Oceania",
+    "olmo2:Oceania"
+   ],
+   "Japan": [
+    "dup"
+   ]
+  }
+ },
+ "B2_adjective": {
+  "kept": [
+   [
+    "bright",
+    "brighter",
+    "brightest",
+    "brightly",
+    "brightness"
+   ],
+   [
+    "great",
+    "greater",
+    "greatest",
+    "greatly",
+    "greatness"
+   ]
+  ],
+  "dropped": {
+   "dark": [
+    "pythia:darkest",
+    "pythia:darkly",
+    "olmo2:darkly"
+   ],
+   "quick": [
+    "pythia:quickest",
+    "pythia:quickness",
+    "olmo2:quickness"
+   ],
+   "slow": [
+    "pythia:slowest",
+    "pythia:slowness",
+    "olmo2:slowest",
+    "olmo2:slowness"
+   ],
+   "soft": [
+    "pythia:softest",
+    "pythia:softness",
+    "olmo2:softest",
+    "olmo2:softness"
+   ],
+   "loud": [
+    "pythia:loudest",
+    "pythia:loudness",
+    "olmo2:loudest",
+    "olmo2:loudness"
+   ],
+   "rough": [
+    "pythia:rougher",
+    "pythia:roughest",
+    "olmo2:rougher",
+    "olmo2:roughest",
+    "olmo2:roughness"
+   ],
+   "smooth": [
+    "pythia:smoother",
+    "pythia:smoothest",
+    "pythia:smoothness",
+    "olmo2:smoothest",
+    "olmo2:smoothness"
+   ],
+   "warm": [
+    "pythia:warmest",
+    "pythia:warmly",
+    "pythia:warmness",
+    "olmo2:warmest",
+    "olmo2:warmness"
+   ],
+   "cold": [
+    "pythia:colder",
+    "pythia:coldest",
+    "pythia:coldly",
+    "pythia:coldness",
+    "olmo2:coldest",
+    "olmo2:coldly",
+    "olmo2:coldness"
+   ],
+   "sweet": [
+    "pythia:sweeter",
+    "pythia:sweetest",
+    "pythia:sweetly",
+    "olmo2:sweeter",
+    "olmo2:sweetest",
+    "olmo2:sweetly"
+   ],
+   "bold": [
+    "pythia:bolder",
+    "pythia:boldest",
+    "pythia:boldly",
+    "pythia:boldness",
+    "olmo2:bolder",
+    "olmo2:boldest",
+    "olmo2:boldness"
+   ],
+   "calm": [
+    "pythia:calmer",
+    "pythia:calmest",
+    "pythia:calmness",
+    "olmo2:calmer",
+    "olmo2:calmest",
+    "olmo2:calmness"
+   ],
+   "wild": [
+    "pythia:wildest",
+    "pythia:wildness",
+    "olmo2:wilder",
+    "olmo2:wildest",
+    "olmo2:wildness"
+   ],
+   "kind": [
+    "pythia:kindest",
+    "olmo2:kinder",
+    "olmo2:kindest"
+   ],
+   "proud": [
+    "pythia:prouder",
+    "pythia:proudest",
+    "pythia:proudness",
+    "olmo2:prouder",
+    "olmo2:proudest",
+    "olmo2:proudness"
+   ],
+   "brave": [
+    "pythia:braver",
+    "pythia:bravest",
+    "pythia:bravely",
+    "pythia:braveness",
+    "olmo2:braver",
+    "olmo2:bravest",
+    "olmo2:bravely",
+    "olmo2:braveness"
+   ],
+   "sad": [
+    "pythia:sadder",
+    "pythia:saddest",
+    "olmo2:sadder",
+    "olmo2:saddest"
+   ],
+   "glad": [
+    "pythia:gladder",
+    "pythia:gladdest",
+    "pythia:gladness",
+    "olmo2:gladder",
+    "olmo2:gladdest",
+    "olmo2:gladness"
+   ],
+   "weak": [
+    "pythia:weakest",
+    "olmo2:weakly"
+   ],
+   "strong": [
+    "pythia:strongness",
+    "olmo2:strongness"
+   ],
+   "deep": [
+    "pythia:deepness",
+    "olmo2:deepness"
+   ],
+   "tight": [
+    "pythia:tightest",
+    "pythia:tightness",
+    "olmo2:tightest",
+    "olmo2:tightness"
+   ],
+   "loose": [
+    "pythia:looser",
+    "pythia:loosest",
+    "pythia:looseness",
+    "olmo2:looser",
+    "olmo2:loosest",
+    "olmo2:looseness"
+   ],
+   "fresh": [
+    "pythia:fresher",
+    "pythia:freshest",
+    "pythia:freshness",
+    "olmo2:fresher",
+    "olmo2:freshest"
+   ],
+   "clean": [
+    "pythia:cleanest",
+    "pythia:cleanly",
+    "pythia:cleanness",
+    "olmo2:cleanest",
+    "olmo2:cleanness"
+   ],
+   "neat": [
+    "pythia:neater",
+    "pythia:neatest",
+    "pythia:neatness",
+    "olmo2:neater",
+    "olmo2:neatest",
+    "olmo2:neatness"
+   ],
+   "rich": [
+    "pythia:richly",
+    "olmo2:richly"
+   ],
+   "poor": [
+    "pythia:poorness",
+    "olmo2:poorness"
+   ],
+   "harsh": [
+    "pythia:harsher",
+    "pythia:harshest",
+    "pythia:harshly",
+    "pythia:harshness",
+    "olmo2:harsher",
+    "olmo2:harshest",
+    "olmo2:harshly",
+    "olmo2:harshness"
+   ],
+   "firm": [
+    "pythia:firmer",
+    "pythia:firmest",
+    "pythia:firmness",
+    "olmo2:firmer",
+    "olmo2:firmest",
+    "olmo2:firmness"
+   ],
+   "fair": [
+    "pythia:fairer",
+    "pythia:fairest",
+    "olmo2:fairer",
+    "olmo2:fairest"
+   ],
+   "plain": [
+    "pythia:plainer",
+    "pythia:plainest",
+    "pythia:plainness",
+    "olmo2:plainer",
+    "olmo2:plainest",
+    "olmo2:plainness"
+   ],
+   "quiet": [
+    "pythia:quieter",
+    "pythia:quietest",
+    "pythia:quietness",
+    "olmo2:quietest",
+    "olmo2:quietness"
+   ],
+   "swift": [
+    "pythia:swifter",
+    "pythia:swiftest",
+    "pythia:swiftness",
+    "olmo2:swifter",
+    "olmo2:swiftest",
+    "olmo2:swiftness"
+   ],
+   "sharp": [
+    "pythia:sharper",
+    "pythia:sharpest",
+    "pythia:sharpness",
+    "olmo2:sharpest",
+    "olmo2:sharpness"
+   ],
+   "thick": [
+    "pythia:thickest",
+    "pythia:thickly",
+    "olmo2:thickest",
+    "olmo2:thickly"
+   ],
+   "thin": [
+    "pythia:thinnest",
+    "pythia:thinness",
+    "olmo2:thinnest",
+    "olmo2:thinness"
+   ],
+   "broad": [
+    "pythia:broadest",
+    "pythia:broadness",
+    "olmo2:broadest",
+    "olmo2:broadness"
+   ],
+   "wide": [
+    "pythia:widest",
+    "pythia:wideness",
+    "olmo2:wideness"
+   ],
+   "high": [
+    "pythia:highness",
+    "olmo2:highness"
+   ],
+   "low": [
+    "pythia:lowly",
+    "pythia:lowness",
+    "olmo2:lowly",
+    "olmo2:lowness"
+   ],
+   "near": [
+    "pythia:nearness",
+    "olmo2:nearness"
+   ],
+   "short": [
+    "pythia:shortness",
+    "olmo2:shortness"
+   ],
+   "long": [
+    "pythia:longly",
+    "pythia:longness",
+    "olmo2:longly",
+    "olmo2:longness"
+   ],
+   "light": [
+    "pythia:lightest",
+    "pythia:lightness",
+    "olmo2:lightest",
+    "olmo2:lightness"
+   ]
+  }
+ },
+ "B3_translation": {
+  "kept": [
+   [
+    "time",
+    "temps",
+    "tiempo",
+    "Zeit",
+    "tempo"
+   ]
+  ],
+  "dropped": {
+   "water": [
+    "pythia:eau",
+    "pythia:agua",
+    "pythia:Wasser",
+    "pythia:acqua",
+    "olmo2:eau",
+    "olmo2:acqua"
+   ],
+   "dog": [
+    "pythia:chien",
+    "pythia:perro",
+    "pythia:Hund",
+    "olmo2:chien",
+    "olmo2:perro"
+   ],
+   "cat": [
+    "pythia:gato",
+    "pythia:Katze",
+    "pythia:gatto",
+    "olmo2:gato",
+    "olmo2:Katze",
+    "olmo2:gatto"
+   ],
+   "bread": [
+    "pythia:Brot",
+    "olmo2:Brot"
+   ],
+   "milk": [
+    "pythia:lait",
+    "pythia:leche",
+    "pythia:Milch",
+    "pythia:latte",
+    "olmo2:lait",
+    "olmo2:leche",
+    "olmo2:Milch",
+    "olmo2:latte"
+   ],
+   "day": [
+    "pythia:giorno"
+   ],
+   "night": [
+    "pythia:nuit",
+    "pythia:noche",
+    "pythia:Nacht",
+    "pythia:notte",
+    "olmo2:notte"
+   ],
+   "sun": [
+    "pythia:soleil",
+    "pythia:Sonne",
+    "olmo2:soleil",
+    "olmo2:Sonne"
+   ],
+   "red": [
+    "pythia:rouge",
+    "pythia:rojo",
+    "pythia:rosso",
+    "olmo2:rojo",
+    "olmo2:rosso"
+   ],
+   "black": [
+    "pythia:noir",
+    "pythia:negro",
+    "pythia:schwarz",
+    "pythia:nero",
+    "olmo2:schwarz",
+    "olmo2:nero"
+   ],
+   "white": [
+    "pythia:blanc",
+    "pythia:blanco",
+    "pythia:wei\u00df",
+    "pythia:bianco",
+    "olmo2:bianco"
+   ],
+   "small": [
+    "pythia:petit",
+    "pythia:peque\u00f1o",
+    "pythia:klein",
+    "pythia:piccolo",
+    "olmo2:peque\u00f1o",
+    "olmo2:piccolo"
+   ],
+   "good": [
+    "pythia:bueno",
+    "pythia:buono",
+    "olmo2:buono"
+   ],
+   "new": [
+    "pythia:nuevo",
+    "pythia:nuovo"
+   ],
+   "old": [
+    "pythia:vieux",
+    "pythia:viejo",
+    "pythia:vecchio",
+    "olmo2:viejo",
+    "olmo2:vecchio"
+   ],
+   "man": [
+    "pythia:homme",
+    "pythia:hombre",
+    "pythia:uomo"
+   ],
+   "woman": [
+    "pythia:femme",
+    "pythia:mujer",
+    "pythia:Frau",
+    "pythia:donna"
+   ],
+   "child": [
+    "pythia:enfant",
+    "pythia:ni\u00f1o",
+    "pythia:bambino",
+    "olmo2:enfant",
+    "olmo2:ni\u00f1o",
+    "olmo2:bambino"
+   ],
+   "friend": [
+    "pythia:ami",
+    "pythia:amigo",
+    "pythia:Freund",
+    "pythia:amico",
+    "olmo2:amico"
+   ],
+   "king": [
+    "pythia:roi",
+    "pythia:rey",
+    "pythia:K\u00f6nig",
+    "olmo2:rey",
+    "olmo2:K\u00f6nig"
+   ],
+   "tree": [
+    "pythia:arbre",
+    "pythia:\u00e1rbol",
+    "pythia:Baum",
+    "pythia:albero",
+    "olmo2:arbre",
+    "olmo2:\u00e1rbol",
+    "olmo2:albero"
+   ],
+   "car": [
+    "pythia:voiture",
+    "pythia:coche",
+    "pythia:macchina",
+    "olmo2:coche",
+    "olmo2:macchina"
+   ],
+   "city": [
+    "pythia:Stadt",
+    "pythia:citt\u00e0"
+   ],
+   "world": [
+    "pythia:mondo"
+   ],
+   "year": [
+    "pythia:a\u00f1o",
+    "pythia:Jahr",
+    "pythia:anno"
+   ],
+   "head": [
+    "pythia:t\u00eate",
+    "pythia:cabeza",
+    "pythia:Kopf",
+    "pythia:testa",
+    "olmo2:Kopf",
+    "olmo2:testa"
+   ],
+   "heart": [
+    "pythia:c\u0153ur",
+    "pythia:coraz\u00f3n",
+    "pythia:cuore",
+    "olmo2:c\u0153ur",
+    "olmo2:coraz\u00f3n",
+    "olmo2:cuore"
+   ],
+   "love": [
+    "pythia:amour",
+    "pythia:amor",
+    "pythia:Liebe",
+    "pythia:amore"
+   ],
+   "fire": [
+    "pythia:feu",
+    "pythia:fuego",
+    "pythia:Feuer",
+    "pythia:fuoco",
+    "olmo2:fuego",
+    "olmo2:Feuer",
+    "olmo2:fuoco"
+   ],
+   "earth": [
+    "pythia:terre",
+    "pythia:tierra",
+    "pythia:Erde",
+    "pythia:terra",
+    "olmo2:tierra",
+    "olmo2:Erde"
+   ],
+   "sea": [
+    "pythia:Meer"
+   ],
+   "fish": [
+    "pythia:poisson",
+    "pythia:pez",
+    "pythia:Fisch",
+    "pythia:pesce",
+    "olmo2:poisson",
+    "olmo2:pez",
+    "olmo2:Fisch",
+    "olmo2:pesce"
+   ],
+   "bird": [
+    "pythia:oiseau",
+    "pythia:p\u00e1jaro",
+    "pythia:Vogel",
+    "pythia:uccello",
+    "olmo2:oiseau",
+    "olmo2:p\u00e1jaro",
+    "olmo2:Vogel",
+    "olmo2:uccello"
+   ],
+   "horse": [
+    "pythia:cheval",
+    "pythia:caballo",
+    "pythia:Pferd",
+    "pythia:cavallo",
+    "olmo2:cheval",
+    "olmo2:caballo",
+    "olmo2:Pferd",
+    "olmo2:cavallo"
+   ],
+   "door": [
+    "pythia:porte",
+    "pythia:puerta",
+    "pythia:T\u00fcr",
+    "pythia:porta",
+    "olmo2:puerta"
+   ],
+   "window": [
+    "pythia:fen\u00eatre",
+    "pythia:ventana",
+    "pythia:Fenster",
+    "pythia:finestra",
+    "olmo2:fen\u00eatre",
+    "olmo2:Fenster",
+    "olmo2:finestra"
+   ],
+   "school": [
+    "pythia:\u00e9cole",
+    "pythia:escuela",
+    "pythia:Schule",
+    "pythia:scuola",
+    "olmo2:\u00e9cole",
+    "olmo2:escuela",
+    "olmo2:Schule",
+    "olmo2:scuola"
+   ],
+   "church": [
+    "pythia:\u00e9glise",
+    "pythia:iglesia",
+    "pythia:Kirche",
+    "pythia:chiesa",
+    "olmo2:\u00e9glise",
+    "olmo2:iglesia",
+    "olmo2:Kirche",
+    "olmo2:chiesa"
+   ],
+   "money": [
+    "pythia:argent",
+    "pythia:dinero",
+    "pythia:Geld",
+    "pythia:soldi",
+    "olmo2:soldi"
+   ],
+   "work": [
+    "pythia:trabajo",
+    "pythia:Arbeit",
+    "pythia:lavoro"
+   ],
+   "word": [
+    "pythia:palabra",
+    "pythia:Wort",
+    "pythia:parola",
+    "olmo2:parola"
+   ],
+   "yes": [
+    "pythia:oui",
+    "pythia:s\u00ec",
+    "olmo2:s\u00ec"
+   ],
+   "summer": [
+    "pythia:verano",
+    "pythia:Sommer",
+    "olmo2:verano"
+   ],
+   "morning": [
+    "pythia:matin",
+    "pythia:ma\u00f1ana",
+    "pythia:Morgen",
+    "pythia:mattina",
+    "olmo2:matin",
+    "olmo2:Morgen",
+    "olmo2:mattina"
+   ],
+   "evening": [
+    "pythia:soir",
+    "pythia:tarde",
+    "pythia:Abend",
+    "olmo2:Abend"
+   ],
+   "life": [
+    "pythia:Leben",
+    "pythia:vita"
+   ],
+   "death": [
+    "pythia:muerte",
+    "pythia:morte",
+    "olmo2:muerte",
+    "olmo2:morte"
+   ],
+   "God": [
+    "pythia:Dieu",
+    "pythia:Dio",
+    "olmo2:Dieu"
+   ],
+   "blue": [
+    "pythia:bleu",
+    "pythia:azul",
+    "pythia:blau",
+    "pythia:blu",
+    "olmo2:bleu",
+    "olmo2:azul",
+    "olmo2:blau",
+    "olmo2:blu"
+   ],
+   "street": [
+    "pythia:calle",
+    "pythia:Stra\u00dfe",
+    "pythia:strada",
+    "olmo2:Stra\u00dfe",
+    "olmo2:strada"
+   ],
+   "wine": [
+    "pythia:vino",
+    "pythia:Wein",
+    "pythia:vino",
+    "olmo2:vino",
+    "olmo2:vino",
+    "dup"
+   ],
+   "food": [
+    "pythia:nourriture",
+    "pythia:comida",
+    "pythia:Essen",
+    "pythia:cibo",
+    "olmo2:nourriture",
+    "olmo2:cibo"
+   ],
+   "book": [
+    "pythia:livre",
+    "pythia:libro",
+    "pythia:libro",
+    "dup"
+   ],
+   "house": [
+    "pythia:maison",
+    "dup"
+   ]
+  }
+ },
+ "B4_city": {
+  "kept": [
+   [
+    "Lyon",
+    "France",
+    "French",
+    "Europe",
+    "Paris"
+   ],
+   [
+    "Marseille",
+    "France",
+    "French",
+    "Europe",
+    "Paris"
+   ],
+   [
+    "Nice",
+    "France",
+    "French",
+    "Europe",
+    "Paris"
+   ],
+   [
+    "Bordeaux",
+    "France",
+    "French",
+    "Europe",
+    "Paris"
+   ],
+   [
+    "Toulouse",
+    "France",
+    "French",
+    "Europe",
+    "Paris"
+   ],
+   [
+    "Lille",
+    "France",
+    "French",
+    "Europe",
+    "Paris"
+   ],
+   [
+    "Strasbourg",
+    "France",
+    "French",
+    "Europe",
+    "Paris"
+   ],
+   [
+    "Nantes",
+    "France",
+    "French",
+    "Europe",
+    "Paris"
+   ],
+   [
+    "Munich",
+    "Germany",
+    "German",
+    "Europe",
+    "Berlin"
+   ],
+   [
+    "Hamburg",
+    "Germany",
+    "German",
+    "Europe",
+    "Berlin"
+   ],
+   [
+    "Frankfurt",
+    "Germany",
+    "German",
+    "Europe",
+    "Berlin"
+   ],
+   [
+    "Cologne",
+    "Germany",
+    "German",
+    "Europe",
+    "Berlin"
+   ],
+   [
+    "Stuttgart",
+    "Germany",
+    "German",
+    "Europe",
+    "Berlin"
+   ],
+   [
+    "Dresden",
+    "Germany",
+    "German",
+    "Europe",
+    "Berlin"
+   ],
+   [
+    "Leipzig",
+    "Germany",
+    "German",
+    "Europe",
+    "Berlin"
+   ],
+   [
+    "Bremen",
+    "Germany",
+    "German",
+    "Europe",
+    "Berlin"
+   ],
+   [
+    "Milan",
+    "Italy",
+    "Italian",
+    "Europe",
+    "Rome"
+   ],
+   [
+    "Naples",
+    "Italy",
+    "Italian",
+    "Europe",
+    "Rome"
+   ],
+   [
+    "Venice",
+    "Italy",
+    "Italian",
+    "Europe",
+    "Rome"
+   ],
+   [
+    "Florence",
+    "Italy",
+    "Italian",
+    "Europe",
+    "Rome"
+   ],
+   [
+    "Turin",
+    "Italy",
+    "Italian",
+    "Europe",
+    "Rome"
+   ],
+   [
+    "Genoa",
+    "Italy",
+    "Italian",
+    "Europe",
+    "Rome"
+   ],
+   [
+    "Palermo",
+    "Italy",
+    "Italian",
+    "Europe",
+    "Rome"
+   ],
+   [
+    "Bologna",
+    "Italy",
+    "Italian",
+    "Europe",
+    "Rome"
+   ],
+   [
+    "Barcelona",
+    "Spain",
+    "Spanish",
+    "Europe",
+    "Madrid"
+   ],
+   [
+    "Seville",
+    "Spain",
+    "Spanish",
+    "Europe",
+    "Madrid"
+   ],
+   [
+    "Valencia",
+    "Spain",
+    "Spanish",
+    "Europe",
+    "Madrid"
+   ],
+   [
+    "Bilbao",
+    "Spain",
+    "Spanish",
+    "Europe",
+    "Madrid"
+   ],
+   [
+    "Malaga",
+    "Spain",
+    "Spanish",
+    "Europe",
+    "Madrid"
+   ],
+   [
+    "Granada",
+    "Spain",
+    "Spanish",
+    "Europe",
+    "Madrid"
+   ],
+   [
+    "Porto",
+    "Portugal",
+    "Portuguese",
+    "Europe",
+    "Lisbon"
+   ],
+   [
+    "Braga",
+    "Portugal",
+    "Portuguese",
+    "Europe",
+    "Lisbon"
+   ],
+   [
+    "Coimbra",
+    "Portugal",
+    "Portuguese",
+    "Europe",
+    "Lisbon"
+   ],
+   [
+    "Thessaloniki",
+    "Greece",
+    "Greek",
+    "Europe",
+    "Athens"
+   ],
+   [
+    "Patras",
+    "Greece",
+    "Greek",
+    "Europe",
+    "Athens"
+   ],
+   [
+    "Rotterdam",
+    "Netherlands",
+    "Dutch",
+    "Europe",
+    "Amsterdam"
+   ],
+   [
+    "Utrecht",
+    "Netherlands",
+    "Dutch",
+    "Europe",
+    "Amsterdam"
+   ],
+   [
+    "Eindhoven",
+    "Netherlands",
+    "Dutch",
+    "Europe",
+    "Amsterdam"
+   ],
+   [
+    "Manchester",
+    "Britain",
+    "English",
+    "Europe",
+    "London"
+   ],
+   [
+    "Liverpool",
+    "Britain",
+    "English",
+    "Europe",
+    "London"
+   ],
+   [
+    "Birmingham",
+    "Britain",
+    "English",
+    "Europe",
+    "London"
+   ],
+   [
+    "Leeds",
+    "Britain",
+    "English",
+    "Europe",
+    "London"
+   ],
+   [
+    "Bristol",
+    "Britain",
+    "English",
+    "Europe",
+    "London"
+   ],
+   [
+    "Glasgow",
+    "Britain",
+    "English",
+    "Europe",
+    "London"
+   ],
+   [
+    "Edinburgh",
+    "Britain",
+    "English",
+    "Europe",
+    "London"
+   ],
+   [
+    "Petersburg",
+    "Russia",
+    "Russian",
+    "Europe",
+    "Moscow"
+   ],
+   [
+    "Novosibirsk",
+    "Russia",
+    "Russian",
+    "Europe",
+    "Moscow"
+   ],
+   [
+    "Kazan",
+    "Russia",
+    "Russian",
+    "Europe",
+    "Moscow"
+   ],
+   [
+    "Krakow",
+    "Poland",
+    "Polish",
+    "Europe",
+    "Warsaw"
+   ],
+   [
+    "Gdansk",
+    "Poland",
+    "Polish",
+    "Europe",
+    "Warsaw"
+   ],
+   [
+    "Wroclaw",
+    "Poland",
+    "Polish",
+    "Europe",
+    "Warsaw"
+   ],
+   [
+    "Gothenburg",
+    "Sweden",
+    "Swedish",
+    "Europe",
+    "Stockholm"
+   ],
+   [
+    "Malmo",
+    "Sweden",
+    "Swedish",
+    "Europe",
+    "Stockholm"
+   ],
+   [
+    "Uppsala",
+    "Sweden",
+    "Swedish",
+    "Europe",
+    "Stockholm"
+   ],
+   [
+    "Osaka",
+    "Japan",
+    "Japanese",
+    "Asia",
+    "Tokyo"
+   ],
+   [
+    "Kyoto",
+    "Japan",
+    "Japanese",
+    "Asia",
+    "Tokyo"
+   ],
+   [
+    "Yokohama",
+    "Japan",
+    "Japanese",
+    "Asia",
+    "Tokyo"
+   ],
+   [
+    "Nagoya",
+    "Japan",
+    "Japanese",
+    "Asia",
+    "Tokyo"
+   ],
+   [
+    "Hiroshima",
+    "Japan",
+    "Japanese",
+    "Asia",
+    "Tokyo"
+   ],
+   [
+    "Sapporo",
+    "Japan",
+    "Japanese",
+    "Asia",
+    "Tokyo"
+   ],
+   [
+    "Shanghai",
+    "China",
+    "Chinese",
+    "Asia",
+    "Beijing"
+   ],
+   [
+    "Guangzhou",
+    "China",
+    "Chinese",
+    "Asia",
+    "Beijing"
+   ],
+   [
+    "Shenzhen",
+    "China",
+    "Chinese",
+    "Asia",
+    "Beijing"
+   ],
+   [
+    "Wuhan",
+    "China",
+    "Chinese",
+    "Asia",
+    "Beijing"
+   ],
+   [
+    "Chengdu",
+    "China",
+    "Chinese",
+    "Asia",
+    "Beijing"
+   ],
+   [
+    "Busan",
+    "Korea",
+    "Korean",
+    "Asia",
+    "Seoul"
+   ],
+   [
+    "Incheon",
+    "Korea",
+    "Korean",
+    "Asia",
+    "Seoul"
+   ],
+   [
+    "Alexandria",
+    "Egypt",
+    "Arabic",
+    "Africa",
+    "Cairo"
+   ],
+   [
+    "Luxor",
+    "Egypt",
+    "Arabic",
+    "Africa",
+    "Cairo"
+   ],
+   [
+    "Giza",
+    "Egypt",
+    "Arabic",
+    "Africa",
+    "Cairo"
+   ],
+   [
+    "Toronto",
+    "Canada",
+    "English",
+    "America",
+    "Ottawa"
+   ],
+   [
+    "Vancouver",
+    "Canada",
+    "English",
+    "America",
+    "Ottawa"
+   ],
+   [
+    "Montreal",
+    "Canada",
+    "English",
+    "America",
+    "Ottawa"
+   ],
+   [
+    "Calgary",
+    "Canada",
+    "English",
+    "America",
+    "Ottawa"
+   ],
+   [
+    "Haifa",
+    "Israel",
+    "Hebrew",
+    "Asia",
+    "Jerusalem"
+   ],
+   [
+    "Eilat",
+    "Israel",
+    "Hebrew",
+    "Asia",
+    "Jerusalem"
+   ]
+  ],
+  "dropped": {
+   "Mumbai": [
+    "pythia:Hindi"
+   ],
+   "Bangalore": [
+    "pythia:Hindi"
+   ],
+   "Chennai": [
+    "pythia:Hindi"
+   ],
+   "Kolkata": [
+    "pythia:Hindi"
+   ],
+   "Hyderabad": [
+    "pythia:Hindi"
+   ],
+   "Istanbul": [
+    "pythia:Ankara"
+   ],
+   "Izmir": [
+    "pythia:Ankara"
+   ],
+   "Antalya": [
+    "pythia:Ankara"
+   ],
+   "Sydney": [
+    "pythia:Oceania",
+    "pythia:Canberra",
+    "olmo2:Oceania"
+   ],
+   "Melbourne": [
+    "pythia:Oceania",
+    "pythia:Canberra",
+    "olmo2:Oceania"
+   ],
+   "Brisbane": [
+    "pythia:Oceania",
+    "pythia:Canberra",
+    "olmo2:Oceania"
+   ],
+   "Perth": [
+    "pythia:Oceania",
+    "pythia:Canberra",
+    "olmo2:Oceania"
+   ],
+   "Adelaide": [
+    "pythia:Oceania",
+    "pythia:Canberra",
+    "olmo2:Oceania"
+   ]
+  }
+ }
+}
