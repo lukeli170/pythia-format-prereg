@@ -33,3 +33,9 @@ Author: Luke Li. Analysis assistance by AI agents (Claude), as disclosed in the 
   - Hashes: `maintrack/phase1b/PHASE1B.sha256` pins the plan, the scorers and tests (`score.py`, `tests.py`, `score_small.py`, `tests_small.py`), the independent verifier (`verify_claude2.py`, written from the plan text alone), the blind forecasts, the frozen items, and the Pile counts and tokenizer audit.
   - Disclosure (§8 of the plan): dev-run values of some arms were seen before the confirmatory design was frozen. The match/no-match arms were scored on no run before this commit.
   - Committed before any held-out run is scored on these formats.
+- `maintrack/mech/MECH_TIMING_PLAN.md` v3.1 (mechanism timing test): does the separator effect start when induction heads form?
+  - Runs: Pythia 14M, 31M and 70M seeds 1–9 (the Phase 1b.4 held-out runs), where induction heads form late enough (1k–4k steps) to vary between seeds.
+  - Primary: within-size rank correlation, pooled over sizes, of the induction-formation crossing (max prefix-matching score ≥ .4) and the separator-effect onset (G ≥ .05), with a one-sided within-size permutation p. Secondary: the same on whole checkpoints, and precedence (no informative run shows the effect before the heads form).
+  - Hashes: `maintrack/mech/MECH_TIMING.sha256` pins the plan, the test (`timing.py`) and the induction measurement it imports (`induction.py`, unchanged), the independent verifier (`verify_timing_claude2.py`, written from the plan text alone), the blind forecast, the synthetic agreement tables, the dev result, and the frozen grid and items.
+  - Disclosure (§8 of the plan): thresholds were fixed with the three seed-0 dev runs in view. No held-out small-size archive had been read and no held-out induction measurement made.
+  - Committed before any of these held-out values is read.

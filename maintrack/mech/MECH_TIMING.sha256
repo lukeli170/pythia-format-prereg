@@ -1,0 +1,12 @@
+# Mechanism timing test manifest (MECH_TIMING_PLAN.md v3.1: induction-head formation vs separator-effect onset at Pythia 14M/31M/70M seeds 1-9). Luke chose to register it (2026-12-16). Hashed before any held-out small-size archive (phase1b/results_small) is read and before induction is measured on any held-out run.
+d12a90cf4441982646c485d0af1b904d0014e25441fe14517a10e95428955edc  maintrack/mech/MECH_TIMING_PLAN.md
+4e358e6b0748ddd4b494182c6858be735b1cd5f8389a63d6cc29ab5a1a023151  maintrack/mech/timing.py
+10001c5cd2bc812be564735b77d70645fd3de3c267b8472b5b127f7a8f1cef04  maintrack/mech/induction.py
+a97b5de99b656bbafa0b90462263200abd5a9cf294fc5c251fe18646753d5e4c  maintrack/mech/verify_timing_claude2.py
+3d4480108864bef853efa65c267be63cd838b7e8ffbbef76aae036a8bef1ad01  maintrack/mech/forecast_timing_claude3.md
+cbf63c13ed59f5b1d9a7e5a5fe30ad8d8021ca18da8fa851b3a79fb3778a639d  maintrack/mech/synthetic_rows_claude2b.json
+f6d44f3a0c69132157cfa844ce5593c385aebdb95cfe35966e466831ac1a6b83  maintrack/mech/synthetic_rows_claude2b_drop.json
+ffdd98739ab84061702e1b8435c219f3fd594a087c1252b01c8e766f628a6efc  maintrack/mech/synthetic_rows_claude_noform.json
+b06d0b99671a8187539922f845abb17a575431693e106651a8a25925775fe555  maintrack/mech/plan_dev/timing_test_dev.json
+ab331cdf74d9c29583eb0d34df9fe36bd60530f0ed3c53c953792233ae293a6f  stage0/common.py
+a56b030351eb92afacd55679c9d7e7bad825a0f1d4fffe68b6a009a9cde624ba  stage0/items_icl.json
