@@ -24,3 +24,12 @@ Author: Luke Li. Analysis assistance by AI agents (Claude), as disclosed in the 
   - Hashes: `maintrack/phase1/PHASE1.sha256` pins the plan, the scorer and tests (`maintrack/phase1/score.py`, `tests.py`), the independent verifier (`verify_claude2.py`, written from the plan text alone), the blind forecasts, the frozen items (`items_familyB.json`, built by `make_familyB.py` from `familyB/candidates.json`), and the dev-pilot results that set TAU.
   - Disclosure: TAU, keeping all four tasks and the choice of this family were made after the dev pilot (160M seeds 0–1, 410M seed 0); see §6 of the plan.
   - Committed before any held-out run is scored on these items.
+- `maintrack/phase1b/PHASE1B_PLAN_v2.md` v2.2 (Phase 1b): is separator steering a match cue?
+  - **MC1:** does a separator never seen in key–value text (`¦`) still steer the verb family? Already scored in Stage 1, but its G has never been computed.
+  - **MC2:** with varied demo separators, does a query separator that matches a demo line beat one that matches none? Counterbalanced over separators.
+  - **1b.4:** Stage 1's rule at Pythia 14M, 31M and 70M (seeds 1–9).
+  - Descriptive: an 8-delimiter dose plot against Pile frequency, a word separator (` and`), and shuffled-form demos.
+  - Runs: Pythia-160M seeds 2–9 and 410M seeds 1–9 (the same 17 runs), plus 14M, 31M and 70M seeds 1–9.
+  - Hashes: `maintrack/phase1b/PHASE1B.sha256` pins the plan, the scorers and tests (`score.py`, `tests.py`, `score_small.py`, `tests_small.py`), the independent verifier (`verify_claude2.py`, written from the plan text alone), the blind forecasts, the frozen items, and the Pile counts and tokenizer audit.
+  - Disclosure (§8 of the plan): dev-run values of some arms were seen before the confirmatory design was frozen. The match/no-match arms were scored on no run before this commit.
+  - Committed before any held-out run is scored on these formats.
