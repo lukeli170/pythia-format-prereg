@@ -1,0 +1,5 @@
+MAX_NEW 32 vs 100, dev 410M s0, 2026-12-16 (Claude-1b). R1_PLAN §11.
+Method: score.py copied with MAX_NEW = 100 and a scratch output folder (no other change), steps 512 6000 64000 on MPS; rows compared by (template, item) with tests.em.
+512    rows 16656  pred differ 273  EM differ 0  ranks differ 0  guard 48/48 2.0e-05
+6000   rows 16656  pred differ 75   EM differ 0  ranks differ 0  guard 48/48 1.7e-05
+64000  rows 16656  pred differ 23   EM differ 0  ranks differ 0  guard 48/48 2.2e-05

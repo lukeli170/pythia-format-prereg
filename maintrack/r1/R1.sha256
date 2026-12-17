@@ -1,0 +1,16 @@
+# R1 manifest (R1_PLAN.md v2.1: does a template change reorder skill emergence in Liu et al. 2026's tasks more than a seed change? Pythia-410M seeds 1-9, plus 1.4B/2.8B descriptive). Luke chose to register it (2026-12-16). Hashed before any held-out run is scored on these templates; only dev 410M seed 0 has been scored. Frozen input source: github.com/KaiserWhoLearns/ElementalTask commit 82a0d57 (MIT).
+e09f0868c033a15dfc52e3462179da703ff569eb0cad31cf34ab72ced665b263  maintrack/r1/R1_PLAN.md
+d12427a49901b79cb0ef1f10ee9fd1ff52da939f858d08256c2a0ce3aec54746  maintrack/r1/tasks.json
+5fa7a6badc01d5c8c004fed2bafbba1510c7a130f2d5cd022b8aab81a6f20849  maintrack/r1/score.py
+10ce66719f8d268b06b48dc22384e4c499e2773fe6279ea36a54fa6fca4f89c8  maintrack/r1/tests.py
+1ad433560511f88ded57f5cfe527e71713e02c684e63a2f264f4d1c6a86d7f54  maintrack/r1/verify_r1_claude2b.py
+3ee4d711e0deb2e8551551f771ebf0d0ba3c0d6e98ae8e6da363e4490acfe3c0  maintrack/r1/forecast_r1_claude3.md
+a7244131ff2f89d0df033c92658bc787b10d79534fa65ff7825da1a359be0c83  maintrack/r1/forecast_r1_claude3_addendum.md
+fb59ad305f800a545bc4a4413d31336159c5609aa4f92c7d9a7a5e20d00c4532  maintrack/r1/dev_values.py
+c23df396162cbe0210b87fecc944a7cc170cd7d8c9033b206aca4d2a4ea68eb2  maintrack/r1/dev_values.json
+f0cb706f834313f1d6471b8a25ce7ab3cd784563bb7cf8b2824e254e8bc290e6  maintrack/r1/maxnew_check.txt
+36a8f7daabe9b55e5a33e5c1e665d6bd7036520c9d02710902ab1a0dc0269bea  maintrack/r1/synth_r1.py
+1979924c3cb7a4bac09956963e3b44db4f7670b01abe6929ffed49c72ed968c4  maintrack/r1/synth_reorder/r1_tests.json
+179aa8baa3d6d80557ccd95463670db5e998c7bbd1c9c59f0bc7249831667463  maintrack/r1/synth_same/r1_tests.json
+3978498d302cb20327fc775db6333b152a2934b87c560d38ac82da73823a1cfa  liu_audit/liu_prompts_olmo2_1b_main.jsonl
+ec7f927dbb23a325a660886f888abaaa8ac16aa87555f4e3b3046740a1c2a0ad  liu_audit/audit_liu.py

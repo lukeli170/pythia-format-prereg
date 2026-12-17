@@ -1,0 +1,155 @@
+{
+ "source": "liu_audit/liu_prompts_olmo2_1b_main.jsonl",
+ "rule": "R1_PLAN.md section 4: all rows parse; >= 20 rows; not defective; not an aggregate; no two tasks share an identical row set (simple_icl == simple_icl_country_to_currency, dropped); within a task, every copy of a prompt that occurs more than once is dropped (all 4 such prompts carry two different targets, e.g. 'haut' -> high / up) and rows with an empty target are dropped",
+ "tasks": {
+  "compositional_gerund_lower_gerund_lower": {
+   "n": 178,
+   "cluster": 3
+  },
+  "compositional_gerund_reverse_first_gerund_reverse_first": {
+   "n": 178,
+   "cluster": 3
+  },
+  "compositional_gerund_upper_reverse_gerund_upper_reverse": {
+   "n": 178,
+   "cluster": 3
+  },
+  "compositional_lower_reverse_first_lower_reverse_first": {
+   "n": 26,
+   "cluster": 4
+  },
+  "compositional_lower_reverse_last_lower_reverse_last": {
+   "n": 26,
+   "cluster": 4
+  },
+  "compositional_plural_lower_plural_lower": {
+   "n": 165,
+   "cluster": 0
+  },
+  "compositional_plural_reverse_first_plural_reverse_first": {
+   "n": 165,
+   "cluster": 0
+  },
+  "compositional_plural_upper_reverse_plural_upper_reverse": {
+   "n": 165,
+   "cluster": 0
+  },
+  "compositional_translate_eng_fr_first_translate_eng_fr_first": {
+   "n": 173,
+   "cluster": 0
+  },
+  "compositional_translate_eng_fr_last_translate_eng_fr_last": {
+   "n": 173,
+   "cluster": 0
+  },
+  "compositional_translate_eng_fr_lower_translate_eng_fr_lower": {
+   "n": 173,
+   "cluster": 0
+  },
+  "compositional_translate_eng_fr_upper_reverse_translate_eng_fr_upper_reverse": {
+   "n": 172,
+   "cluster": 0
+  },
+  "compositional_translate_fr_eng_first_translate_fr_eng_first": {
+   "n": 171,
+   "cluster": 1
+  },
+  "compositional_translate_fr_eng_last_translate_fr_eng_last": {
+   "n": 171,
+   "cluster": 1
+  },
+  "compositional_translate_fr_eng_lower_translate_fr_eng_lower": {
+   "n": 171,
+   "cluster": 1
+  },
+  "compositional_translate_fr_eng_reverse_translate_fr_eng_reverse": {
+   "n": 171,
+   "cluster": 1
+  },
+  "compositional_translate_sp_eng_first_translate_sp_eng_first": {
+   "n": 178,
+   "cluster": 2
+  },
+  "compositional_translate_sp_eng_last_translate_sp_eng_last": {
+   "n": 178,
+   "cluster": 2
+  },
+  "compositional_translate_sp_eng_lower_translate_sp_eng_lower": {
+   "n": 178,
+   "cluster": 2
+  },
+  "compositional_translate_sp_eng_reverse_translate_sp_eng_reverse": {
+   "n": 178,
+   "cluster": 2
+  },
+  "compositional_upper_reverse_first_upper_reverse_first": {
+   "n": 26,
+   "cluster": 5
+  },
+  "compositional_upper_reverse_last_upper_reverse_last": {
+   "n": 26,
+   "cluster": 5
+  },
+  "copying": {
+   "n": 20,
+   "cluster": 7
+  },
+  "logical_ops_conjunction": {
+   "n": 20,
+   "cluster": 8
+  },
+  "logical_ops_negation": {
+   "n": 20,
+   "cluster": 9
+  },
+  "math": {
+   "n": 20,
+   "cluster": 10
+  },
+  "multistep_arithmetic_three_step": {
+   "n": 20,
+   "cluster": 11
+  },
+  "multistep_arithmetic_two_step": {
+   "n": 20,
+   "cluster": 12
+  },
+  "simple_icl_country_to_capital": {
+   "n": 184,
+   "cluster": 6
+  },
+  "simple_icl_country_to_currency": {
+   "n": 198,
+   "cluster": 6
+  },
+  "simple_icl_first_letter": {
+   "n": 190,
+   "cluster": 13
+  },
+  "simple_icl_lowercase": {
+   "n": 26,
+   "cluster": 4
+  },
+  "simple_icl_singular_to_plural": {
+   "n": 165,
+   "cluster": 0
+  },
+  "simple_icl_translate_eng_fr": {
+   "n": 173,
+   "cluster": 0
+  },
+  "simple_icl_translate_fr_eng": {
+   "n": 167,
+   "cluster": 1
+  },
+  "simple_icl_translate_sp_eng": {
+   "n": 178,
+   "cluster": 2
+  },
+  "simple_icl_uppercase": {
+   "n": 26,
+   "cluster": 5
+  }
+ },
+ "cluster_rule": "connected components of the graph 'two tasks share >= 10 distinct parsed query inputs'"
+}

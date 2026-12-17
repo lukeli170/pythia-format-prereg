@@ -39,3 +39,11 @@ Author: Luke Li. Analysis assistance by AI agents (Claude), as disclosed in the 
   - Hashes: `maintrack/mech/MECH_TIMING.sha256` pins the plan, the test (`timing.py`) and the induction measurement it imports (`induction.py`, unchanged), the independent verifier (`verify_timing_claude2.py`, written from the plan text alone), the blind forecast, the synthetic agreement tables, the dev result, and the frozen grid and items.
   - Disclosure (§8 of the plan): thresholds were fixed with the three seed-0 dev runs in view. No held-out small-size archive had been read and no held-out induction measurement made.
   - Committed before any of these held-out values is read.
+- `maintrack/r1/R1_PLAN.md` v2.1 (R1): does a one-line template change reorder the emergence of Liu et al. (2026)'s in-context skills more than a change of training seed does?
+  - Tasks: 37 of Liu's tasks (2,776 items), from their saved prompts (`liu_audit/liu_prompts_olmo2_1b_main.jsonl`, built by `liu_audit/audit_liu.py` from github.com/KaiserWhoLearns/ElementalTask commit 82a0d57, MIT License, Copyright (c) 2026 Kaiser Sun; see `stage0/THIRD_PARTY_ElementalTask_LICENSE`).
+  - Templates: T0 (`Input:` / `Output:`), T1-drop (colons removed), T1-bare (bare `x y` lines), T2 (`=`), T-Liu (Liu's literal prompts), and a zero-shot pass.
+  - Runs: Pythia-410M seeds 1–9 (primary), and 1.4B and 2.8B (descriptive). Dev: 410M seed 0 only.
+  - Primary: C1 (T1-drop vs T0) and C2 (T1-bare vs T0). The paired sign test compares, per seed, the cross-seed τ-b of emergence order with the within-seed template τ-b. It is backed by a split-half noise guard and a parse-free metric. There is also a registered predictor (delay vs demo dependence).
+  - Hashes: `maintrack/r1/R1.sha256` pins the plan, the scorer and tests (`score.py`, `tests.py`), the independent verifier (`verify_r1_claude2b.py`, written from the plan text alone), the blind forecast and its addendum, the dev record, the synthetic agreement outputs, and the frozen inputs.
+  - Disclosure (§11 of the plan): the dev-set rule made C2 secondary (9 tasks crossed, 10 needed). Luke reinstated C2 as primary from dev data only, before any held-out value existed.
+  - Committed before any held-out run is scored on these templates.
