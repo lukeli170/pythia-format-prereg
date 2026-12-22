@@ -1,0 +1,45 @@
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 28791.59it/s]
+{
+ "run": "410m-s0",
+ "step": 4000,
+ "checks": 179,
+ "worst": {
+  "scores": {
+   "max_error": 9.884126472847754e-08,
+   "tolerance": 1e-05,
+   "at": "scores/prefix"
+  },
+  "cells": {
+   "max_error": 1.828423272254298e-05,
+   "tolerance": 0.005,
+   "at": "cells/11/donor_u"
+  },
+  "cos": {
+   "max_error": 2.5586209484451672e-08,
+   "tolerance": 1e-05,
+   "at": "cos/31/U"
+  },
+  "target": {
+   "max_error": 4.949979484081268e-06,
+   "tolerance": 1e-05,
+   "at": "target/11/MC"
+  },
+  "removed": {
+   "max_error": 4.628664839856356e-06,
+   "tolerance": 1e-05,
+   "at": "removed/11/MC"
+  },
+  "mass": {
+   "max_error": 1.774517421181815e-07,
+   "tolerance": 1e-05,
+   "at": "mass/00/MC"
+  },
+  "vectors": {
+   "max_error": 9.640102384134153e-07,
+   "tolerance": 1e-05,
+   "at": "vectors/01/v_past/random"
+  }
+ },
+ "failures": [],
+ "n_failures": 0
+}
