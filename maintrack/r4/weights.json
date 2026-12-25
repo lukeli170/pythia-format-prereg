@@ -1,0 +1,20 @@
+{
+ "EleutherAI/pythia-1.4b-deduped": {
+  "model.safetensors": "189cd3ab431e94de95dbea82940028ce58913f4580a8b2cbe2ba9972af3f8f1d"
+ },
+ "EleutherAI/pythia-1b": {
+  "model.safetensors": "185219d5f766280769d4c5bed04ab6cca1ad0eab23f5962af3d54e378da4eb7c"
+ },
+ "EleutherAI/pythia-1b-deduped": {
+  "model.safetensors": "2a6c8fa84010c4cacb7c8667fbec2167fddbe313ba4f4aa55290a7d4018971ac"
+ },
+ "EleutherAI/pythia-2.8b": {
+  "model-00001-of-00002.safetensors": "08390693471430e08822e2200872146ab15fe0d585470c9cee809da1dcae77c8",
+  "model-00002-of-00002.safetensors": "06a586b805cd5aecb84e76c4cc726399cd40702f5af9a6c9de9e7e2ac5e6f6c2"
+ },
+ "EleutherAI/pythia-2.8b-deduped": {
+  "model-00001-of-00003.safetensors": "61a9d88cc41275526fbcc509469b877a272f91cfe87f4afdeb99a00f006512de",
+  "model-00002-of-00003.safetensors": "6c26dbc10b8a841e3165e455f0372e8fa83a75653bdfff55326675542f8df301",
+  "model-00003-of-00003.safetensors": "a5072308a58a2fa143c55b553cc91f62bbdb6fe1a34ead8396873bbe5b53b80c"
+ }
+}
